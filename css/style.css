@@ -1,0 +1,362 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fff9fb;
+    color: #3d2c35;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(232, 138, 168, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3d2c35;
+}
+
+.logo span {
+    color: #e06d94;
+}
+
+.nav-links a {
+    margin: 0 14px;
+    text-decoration: none;
+    color: #5c4752;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #e06d94;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-outline {
+    text-decoration: none;
+    padding: 9px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: #e06d94;
+    color: #ffffff;
+    border: 2px solid #e06d94;
+}
+
+.btn-primary:hover {
+    background-color: #c9577e;
+    border-color: #c9577e;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #e06d94;
+    border: 2px solid #f2b8cb;
+    margin-right: 8px;
+}
+
+.btn-outline:hover {
+    background-color: #fceaf0;
+}
+
+/* Hero Section */
+.hero {
+    padding: 85px 8%;
+    text-align: center;
+    background: linear-gradient(135deg, #fff1f6 0%, #ffffff 100%);
+}
+
+.badge {
+    display: inline-block;
+    background-color: #fce4ec;
+    color: #c9577e;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    max-width: 720px;
+    margin: 0 auto 16px;
+    line-height: 1.25;
+}
+
+.hero h1 span {
+    color: #e06d94;
+}
+
+.hero p {
+    max-width: 580px;
+    margin: 0 auto 28px;
+    color: #6b5661;
+    font-size: 16px;
+}
+
+/* Features Section */
+.features {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #3d2c35;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 32px 24px;
+    border-radius: 16px;
+    border: 1px solid #f9dde6;
+    box-shadow: 0 6px 20px rgba(224, 109, 148, 0.06);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card .icon {
+    font-size: 32px;
+    margin-bottom: 14px;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #3d2c35;
+}
+
+.card p {
+    font-size: 14px;
+    color: #6b5661;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 24px;
+    background-color: #ffffff;
+    border-top: 1px solid #f9dde6;
+    font-size: 14px;
+    color: #7d6772;
+}
+
+
+/* Page Header & Tags for Inner Pages */
+.page-header {
+    padding: 50px 8% 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff1f6 0%, #ffffff 100%);
+}
+
+.page-header h1 {
+    font-size: 32px;
+    color: #3d2c35;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: #6b5661;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.course-card {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.course-card .tag {
+    display: inline-block;
+    background-color: #fce4ec;
+    color: #c9577e;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    align-self: flex-start;
+}
+
+.course-card .btn-primary {
+    margin-top: auto;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 13px;
+    padding-left: 16px;
+    padding-right: 16px;
+    align-self: flex-start;
+}
+
+.course-card p {
+    margin-bottom: 20px;
+}
+
+
+/* Login & Signup Pages */
+.auth-section {
+    padding: 60px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    background: linear-gradient(135deg, #fff1f6 0%, #ffffff 100%);
+}
+
+.auth-card {
+    background-color: #ffffff;
+    padding: 36px 32px;
+    border-radius: 18px;
+    border: 1px solid #f9dde6;
+    box-shadow: 0 8px 24px rgba(224, 109, 148, 0.08);
+    width: 100%;
+    max-width: 420px;
+    text-align: left;
+}
+
+.auth-card h2 {
+    font-size: 26px;
+    color: #3d2c35;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.auth-sub {
+    text-align: center;
+    color: #6b5661;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #4d3943;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #f2b8cb;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #e06d94;
+}
+
+.full-btn {
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+    margin-top: 8px;
+    font-size: 15px;
+    padding: 11px;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 13px;
+    color: #6b5661;
+}
+
+.auth-switch a {
+    color: #e06d94;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+/* Saved Page Subtitle */
+.section-subtitle {
+    text-align: left;
+    font-size: 22px;
+    color: #3d2c35;
+    margin-bottom: 20px;
+}
+/* Password show/hide eye icon */
+.password-wrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 42px;
+    box-sizing: border-box;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    color: #888;
+}
+
+.toggle-password:hover {
+    color: #b76e99;
+}
+
+.course-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.course-card > div {
+    margin-top: auto !important;
+    padding-top: 12px;
+}
